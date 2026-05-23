@@ -1,0 +1,16 @@
+Shelter,City,Province,Type,Capacity,Latitude,Longitude,Status
+Government School Relief Camp,Karachi,Sindh,Relief Camp,500,24.8607,67.0011,Available
+District Hospital Karachi,Karachi,Sindh,Hospital,300,24.8750,67.0400,Available
+Rescue 1122 Karachi,Karachi,Sindh,Emergency Center,200,24.9000,67.0800,Active
+Government School Relief Camp,Lahore,Punjab,Relief Camp,600,31.5204,74.3587,Available
+District Hospital Lahore,Lahore,Punjab,Hospital,400,31.5400,74.3300,Available
+Rescue 1122 Lahore,Lahore,Punjab,Emergency Center,250,31.5600,74.3900,Active
+Government School Relief Camp,Islamabad,ICT,Relief Camp,400,33.6844,73.0479,Available
+PIMS Hospital Islamabad,Islamabad,ICT,Hospital,500,33.7077,73.0551,Available
+Rescue 1122 Islamabad,Islamabad,ICT,Emergency Center,250,33.6900,73.0300,Active
+Government School Relief Camp,Multan,Punjab,Relief Camp,450,30.1575,71.5249,Available
+District Hospital Multan,Multan,Punjab,Hospital,350,30.1800,71.5000,Available
+Government School Relief Camp,Sukkur,Sindh,Relief Camp,500,27.7052,68.8574,Available
+District Hospital Sukkur,Sukkur,Sindh,Hospital,300,27.7100,68.8700,Available
+Government School Relief Camp,Swat,KPK,Relief Camp,400,35.2220,72.4258,Available
+District Hospital Swat,Swat,KPK,Hospital,250,35.2300,72.4400,Available

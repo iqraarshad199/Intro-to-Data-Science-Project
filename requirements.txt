@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+streamlit
+folium
+streamlit-folium
+plotly
+geopandas
+joblib
+geopy
+openrouteservice

@@ -1,0 +1,31 @@
+District,Province,latitude,longitude,Rainfall,Population,Flood_Occurred
+Nowshera,KPK,34.015,71.9844,22.0,1800000.0,1
+Charsadda,KPK,34.1482,71.7307,8.6,500000.0,1
+Swat,KPK,35.2227,72.4258,8.6,2200000.0,1
+Muzaffargarh,Punjab,30.0704,71.193,8.6,5500000.0,1
+Rajanpur,Punjab,29.1044,70.3297,7.0,6100000.0,1
+Jacobabad,Sindh,28.282,68.4375,8.6,7300000.0,1
+Sukkur,Sindh,27.7052,68.8574,8.6,8700000.0,1
+Jaffarabad,Balochistan,29.463,67.9218,8.6,9900000.0,1
+Larkana,Sindh,27.557,68.212,8.6,7900000.0,1
+Dadu,Sindh,26.7315,67.7751,8.6,7000000.0,1
+Hyderabad,Sindh,25.396,68.3578,8.6,7200000.0,1
+Jhal Magsi,Balochistan,28.2758,67.4544,8.6,10000000.0,1
+Dadu,Sindh,26.7315,67.7751,8.6,7000000.0,1
+Jacobabad,Sindh,28.282,68.4375,8.6,7300000.0,1
+Sukkur,Sindh,27.7052,68.8574,8.6,8700000.0,1
+Naushahro Feroze,Sindh,26.8425,68.1155,8.6,5750000.0,1
+Khairpur,Sindh,27.5319,68.7588,0.0,7800000.0,1
+Lasbela,Balochistan,26.2063,65.31,8.6,10900000.0,1
+Khuzdar,Balochistan,27.8002,66.6091,8.6,10500000.0,1
+Swat,KPK,35.2227,72.4258,8.6,2200000.0,1
+Dera Ismail Khan,KPK,31.8314,70.9016,8.6,700000.0,1
+Rajanpur,Punjab,29.1044,70.3297,7.0,6100000.0,1
+Muzaffargarh,Punjab,30.0704,71.193,8.6,5500000.0,1
+Buner,KPK,34.558,72.5021,8.6,400000.0,1
+Swat,KPK,35.2227,72.4258,8.6,2200000.0,1
+Bajaur,KPK,34.8453,71.5024,8.6,2600000.0,1
+Muzaffargarh,Punjab,30.0704,71.193,8.6,5500000.0,1
+Rajanpur,Punjab,29.1044,70.3297,7.0,6100000.0,1
+Bahawalnagar,Punjab,29.9868,73.2525,8.6,3400000.0,1
+Multiple GB Districts,Gilgit-Baltistan,36.0,75.0,8.6,5750000.0,1
